@@ -14,6 +14,10 @@
 
 [Скриншот последнего удара](docs/final-hit.png)
 
+## Совместимость
+
+Сборка 1.6.0 загружается на Paper, Folia и Purpur для Minecraft 1.21.8, 1.21.11, 26.1.2 и 26.3. На 26.2 проверен запуск с Paper и Purpur. Защиту дерева и оба режима полной рубки проверили в игре на Folia 26.3.
+
 ## Установка
 
 1. Скачай JAR из [Releases](https://github.com/x-peria15-svg/PlantedTreeChop/releases) и положи в `plugins/` Paper или Folia.

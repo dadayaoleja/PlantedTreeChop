@@ -14,6 +14,10 @@ If a protection plugin blocks even one log, the whole harvest stops. Progress re
 
 [Final hit screenshot](docs/final-hit.png)
 
+## Compatibility
+
+Version 1.6.0 starts on Paper, Folia, and Purpur for Minecraft 1.21.8, 1.21.11, 26.1.2, and 26.3. Startup was also checked on Paper and Purpur for 26.2. The protected-tree check and both chopping modes were tested in-game on Folia 26.3.
+
 ## Install
 
 1. Download the JAR from [Releases](https://github.com/x-peria15-svg/PlantedTreeChop/releases) and put it in the server's `plugins/` directory.
