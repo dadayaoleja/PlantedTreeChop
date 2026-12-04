@@ -22,6 +22,24 @@ If a protection plugin blocks even one log, the whole harvest stops. Progress re
 
 The build targets Paper API 1.21.8 and Java 21. Run the server with the Java version required by your server build.
 
+## Falling trunk setting
+
+The server creates the bundled [config.yml](src/main/resources/config.yml) on first launch. On an existing server, add this block to your config:
+
+```yaml
+animation:
+  enabled: true
+  duration-ticks: 16
+  max-logs: 64
+```
+
+- `enabled: false` keeps Minecraft's usual break effects and drops. This is the default, including for older configs.
+- `enabled: true` plays a short visual fall after the final hit. Drops and protection checks still work the same way.
+- `duration-ticks` controls the duration, from 1 to 60 ticks. At 20 TPS, 20 ticks take about one second.
+- `max-logs` limits the animation to trees with 1 to 128 logs. Larger trees break without the effect.
+
+With `chopping.require-sneak: true`, sneak to use the hit counter. Without sneaking, each log breaks individually. Restart the server after changing the config.
+
 ## Configure
 
 | Key | What it does |

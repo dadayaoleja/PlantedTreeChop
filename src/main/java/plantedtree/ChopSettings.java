@@ -11,7 +11,7 @@ import java.util.concurrent.TimeUnit;
 
 record ChopSettings(boolean requireSneak, boolean requirePermission, Set<String> worlds, Set<Material> tools,
                     boolean naturalTrees, int maxLogs, long timeoutNanos, int fixedHits, int damagePerHit,
-                    int saveEverySeconds, boolean actionBar, String progress, String unavailable, String interrupted) {
+                    int saveEverySeconds, boolean fallEnabled, int fallTicks, int fallMaxLogs, boolean actionBar, String progress, String unavailable, String interrupted) {
     static ChopSettings load(FileConfiguration config) {
         String language = config.getString("language", "en").toLowerCase(Locale.ROOT);
         if (!language.equals("en") && !language.equals("ru")) {
@@ -34,6 +34,9 @@ record ChopSettings(boolean requireSneak, boolean requirePermission, Set<String>
                 range(config, "chopping.fixed-hits", 0, 0, 1024),
                 range(config, "chopping.durability-per-hit", 1, 0, 64),
                 range(config, "storage.save-every-seconds", 10, 1, 600),
+                config.getBoolean("animation.enabled", false),
+                range(config, "animation.duration-ticks", 16, 1, 60),
+                range(config, "animation.max-logs", 64, 1, 128),
                 config.getBoolean("feedback.action-bar", true),
                 config.getString("feedback.progress", russian ? "{hits}/{total} · осталось {remaining}" : "{hits}/{total} · {remaining} left"),
                 config.getString("feedback.unavailable", russian ? "Часть дерева сейчас недоступна" : "Part of this tree is out of reach"),

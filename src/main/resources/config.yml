@@ -19,6 +19,15 @@ chopping:
 storage:
   save-every-seconds: 10
 
+# Optional falling trunk effect / Необязательная анимация падения ствола.
+animation:
+  enabled: false
+  # Duration in ticks (1–60). 20 ticks = 1 second at 20 TPS.
+  # Длительность в тиках (1–60). 20 тиков = 1 секунда при 20 TPS.
+  duration-ticks: 16
+  # Skip the effect for larger trees (1–128) / Лимит брёвен для анимации (1–128).
+  max-logs: 64
+
 feedback:
   action-bar: true
   # Optional overrides / Необязательные переопределения.
