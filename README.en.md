@@ -2,7 +2,7 @@
 
 [Русский](README.md) · English
 
-Sneak and chop a trunk with an axe. Each completed block break counts as one hit. The trunk stays in place until the counter fills, so several players can work on the same tree. The final hit drops the logs and plays a short falling animation.
+Sneak and chop a trunk with an axe. Each completed block break counts as one hit. The trunk stays in place until the counter fills, so several players can work on the same tree. On the final hit, the logs break with the usual Minecraft particles and drops.
 
 If a protection plugin blocks even one log, the whole harvest stops. Progress resets and the trunk stays intact. The plugin does not load chunks to finish a chop or reach into unavailable Folia regions.
 
@@ -28,8 +28,8 @@ The build targets Paper API 1.21.8 and Java 21. Run the server with the Java ver
 | `chopping.fixed-hits` | Set a fixed hit count. Use `0` for one hit per log. |
 | `chopping.durability-per-hit` | Set axe durability used per successful hit. |
 | `storage.save-every-seconds` | Set the save interval. |
-| `feedback.action-bar`, `feedback.fall-ticks` | Toggle progress messages and set the fall time in ticks. Use `0` to turn off the animation. |
+| `feedback.action-bar` | Toggle the hit counter. |
 
-Trees of up to 64 logs can play the animation. Larger trees within the configured limit can still be chopped. Natural recognition relies on logs, roots, and leaves, so custom shapes may be missed. Player-placed logs are tracked when the plugin is running.
+Natural recognition relies on logs, roots, and leaves, so custom shapes may be missed. Player-placed logs are tracked when the plugin is running.
 
 Build with `mvn -B clean verify`. Licensed under [Apache-2.0](LICENSE).

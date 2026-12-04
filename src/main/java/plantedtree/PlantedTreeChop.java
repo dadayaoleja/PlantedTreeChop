@@ -202,21 +202,16 @@ public final class PlantedTreeChop extends JavaPlugin implements Listener {
             if (treesByLog.get(Position.of(entry.getKey())) != tree
                     || entry.getKey().getType() != entry.getValue()) return false;
         }
-        var pivot = logs.keySet().stream().min(Comparator.comparingInt(Block::getY)).orElseThrow();
-        var visual = new ArrayList<FallingTrunk.Log>();
         for (var entry : drops.entrySet()) {
             Block log = entry.getKey();
             if (entry.getValue()) {
-                var data = settings.fallTicks() > 0 && logs.size() <= 64 ? log.getBlockData() : null;
-                if (log.breakNaturally(tool, true) && data != null) visual.add(new FallingTrunk.Log(log, data));
+                log.breakNaturally(tool, true);
             } else {
                 log.setType(Material.AIR);
             }
             if (!Tag.LOGS.isTagged(log.getType())) remove(Position.of(log));
         }
-        if (!tree.logs.isEmpty()) return false;
-        if (!visual.isEmpty()) FallingTrunk.play(this, pivot, visual, settings.fallTicks());
-        return true;
+        return tree.logs.isEmpty();
     }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)

@@ -21,8 +21,6 @@ storage:
 
 feedback:
   action-bar: true
-  # 0 disables the falling animation / 0 выключает анимацию падения.
-  fall-ticks: 12
   # Optional overrides / Необязательные переопределения.
   # progress: "{hits}/{total} - {remaining} left"
   # unavailable: "Part of this tree is out of reach."
