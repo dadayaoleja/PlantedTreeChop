@@ -6,6 +6,14 @@ Sneak and chop a trunk with an axe. Each completed block break counts as one hit
 
 If a protection plugin blocks even one log, the whole harvest stops. Progress resets and the trunk stays intact. The plugin does not load chunks to finish a chop or reach into unavailable Folia regions.
 
+## Chopping in game
+
+| The counter resets and the trunk stays intact | The final hit breaks the trunk |
+| --- | --- |
+| ![The chop counter resets](docs/chop-reset.gif) | ![The trunk breaks and drops its logs](docs/chop-completed.gif) |
+
+[Final hit screenshot](docs/final-hit.png)
+
 ## Install
 
 1. Download the JAR from [Releases](https://github.com/x-peria15-svg/PlantedTreeChop/releases) and put it in the server's `plugins/` directory.
