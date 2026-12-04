@@ -1,0 +1,29 @@
+# Feedback language / Язык сообщений: en or ru.
+language: ru
+
+chopping:
+  # Активация при приседании / Require sneaking.
+  require-sneak: true
+  require-permission: false
+  # Empty means all worlds / Пустой список разрешает все миры.
+  worlds: []
+  # Empty means any Minecraft axe / Пустой список разрешает все топоры.
+  tools: []
+  natural-trees: true
+  max-logs: 256
+  timeout-seconds: 3
+  # 0 = one hit per log / Один удар на бревно.
+  fixed-hits: 0
+  durability-per-hit: 1
+
+storage:
+  save-every-seconds: 10
+
+feedback:
+  action-bar: true
+  # 0 disables the falling animation / 0 выключает анимацию падения.
+  fall-ticks: 12
+  # Optional overrides / Необязательные переопределения.
+  # progress: "{hits}/{total} - {remaining} left"
+  # unavailable: "Part of this tree is out of reach."
+  # interrupted: "Chopping stopped."
