@@ -20,7 +20,7 @@ Version 1.6.0 starts on Paper, Folia, and Purpur for Minecraft 1.21.8, 1.21.11, 
 
 ## Install
 
-1. Download the JAR from [Releases](https://github.com/x-peria15-svg/PlantedTreeChop/releases) and put it in the server's `plugins/` directory.
+1. Download the JAR from [Releases](https://github.com/dadayaoleja/PlantedTreeChop/releases) and put it in the server's `plugins/` directory.
 2. Start Paper or Folia. The plugin creates `plugins/PlantedTreeChop/config.yml`.
 3. Restart after changing settings. When upgrading, keep `trees.yml` to preserve tracked trees and player-placed logs.
 

@@ -20,7 +20,7 @@
 
 ## Установка
 
-1. Скачай JAR из [Releases](https://github.com/x-peria15-svg/PlantedTreeChop/releases) и положи в `plugins/` Paper или Folia.
+1. Скачай JAR из [Releases](https://github.com/dadayaoleja/PlantedTreeChop/releases) и положи в `plugins/` Paper или Folia.
 2. Запусти сервер. Настройки появятся в `plugins/PlantedTreeChop/config.yml`.
 3. После изменений перезапусти сервер. При обновлении сохрани `trees.yml`: в нём записаны посаженные деревья и поставленные игроками брёвна.
 
